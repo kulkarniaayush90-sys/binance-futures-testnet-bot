@@ -1,0 +1,22 @@
+[project]
+name = "binance-futures-testnet-trading-bot"
+version = "1.0.0"
+description = "Production-minded Python CLI for Binance Futures Testnet order execution."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["bot", "cli.py", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"bot/*" = ["E501"]
+"cli.py" = ["E501"]
+"tests/*" = ["E501", "I001"]

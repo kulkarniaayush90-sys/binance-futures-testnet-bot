@@ -1,0 +1,8 @@
+python-binance>=1.0.19,<2.0.0
+python-dotenv>=1.0.1,<2.0.0
+colorama>=0.4.6,<1.0.0
+
+# Development / CI
+pytest>=8.0.0,<9.0.0
+pytest-mock>=3.12.0,<4.0.0
+ruff>=0.4.0,<1.0.0
